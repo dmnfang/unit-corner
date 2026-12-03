@@ -49,7 +49,7 @@ const ACTIVITIES = [
   { title: "Zoom Out",    note: "Guess as the picture zooms out",   url: BASE + "whats-this-zoom/",       units: [[3, 8]] },
 
   // Grade 4 Unit 7: What do you want?
-  { title: "Fruits and Vegetables Relay", note: "Team conversation chain",          url: BASE + "g4-u7-relay/", units: [[4, 7]] },
+  { title: "Plural Relay", note: "Team conversation chain",          url: BASE + "g4-u7-relay/", units: [[4, 7]] },
 
   // Grade 5 Unit 6: At a restaurant.
   { title: "Restaurant",  note: "Order 3 items and say the total",  url: BASE + "restaurant/",   units: [[5, 6]] },
