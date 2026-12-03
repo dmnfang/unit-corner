@@ -1,0 +1,98 @@
+/* Unit Corner: only what clr.css doesn't already provide.
+   Reuses clr.css: .app-shell .home-screen .app-header .brand-name .icon-btn
+   .panels-row .decks-panel .panel-title .group-tabs .group-pill
+   .deck-grid .deck-card (.selected) .deck-card-header .deck-card-title
+   .deck-preview .deck-grid-empty */
+
+/* Per-grade accent for the unit badges, from the CLR mode colors */
+[data-g="3"] { --acc: var(--vanish); }
+[data-g="4"] { --acc: var(--reveal); }
+[data-g="5"] { --acc: var(--roll); }
+[data-g="6"] { --acc: var(--call); }
+
+/* Left panel: fixed-ish width, one-column unit list */
+.unit-nav { flex: 0 0 clamp(280px, 32%, 380px); }
+.unit-detail { flex: 1; }
+
+.unit-nav-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.unit-nav .group-tabs { flex-wrap: nowrap; }
+
+.deck-grid.unit-list { grid-template-columns: minmax(0, 1fr); }
+.unit-card { text-align: left; width: 100%; }
+.unit-card.off { opacity: 0.5; cursor: default; }
+.unit-card.off .unit-badge { background: var(--surface-inset); color: var(--text-muted); }
+
+/* Right panel: activity cards (96px art left, text right) */
+.deck-grid.unit-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+}
+a.deck-card { color: inherit; text-decoration: none; }
+a.deck-card.activity {
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  border-color: var(--stroke-default);
+}
+@media (hover: hover) {
+  a.deck-card.activity:hover { border-color: var(--stroke-selected); }
+}
+a.deck-card.activity:focus-visible { border-color: var(--stroke-selected); }
+
+.activity-art {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  flex: none;
+  border-radius: var(--r-lg);
+  background: var(--acc);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.activity-art svg { width: 40px; height: 40px; }
+.activity-art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.activity-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.activity .deck-card-title { font-size: 20px; line-height: 28px; }
+.activity-note { font-size: 16px; line-height: 24px; color: var(--text-secondary); }
+
+.unit-badge {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: var(--r-pill);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--acc);
+  color: var(--text-primary);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 800;
+}
+
+a.deck-card:focus-visible,
+.unit-card:focus-visible,
+.icon-btn:focus-visible,
+.group-pill:focus-visible { outline: 3px solid var(--text-primary); outline-offset: 2px; }
+
+/* Narrow screens: stack the panels */
+@media (max-width: 760px) {
+  .panels-row { flex-direction: column; }
+  .unit-nav { flex: 0 0 auto; max-height: 45%; }
+  .unit-detail { flex: 1; min-height: 0; }
+}
