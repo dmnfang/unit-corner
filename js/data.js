@@ -56,7 +56,7 @@ const ACTIVITIES = [
   { title: "Restaurant Relay", note: "Team conversation chain",         url: BASE + "g5-u6-relay/", units: [[5, 6]] },
 
   // Grade 6 Unit 6: Save the animals.
-  { title: "Make a Speech", note: "Build a short speech",           url: BASE + "grade6-speech/", units: [[6, 6]] }
+  { title: "Make a Speech", note: "Build a short speech",           url: BASE + "g6-u6-buildspeech/", units: [[6, 6]] }
 ];
 /* Activity art: drop a square image at images/<title-slug>.png (for example
    images/abc-remix.png for "ABC Remix"). Add img: "images/other.png" to an
