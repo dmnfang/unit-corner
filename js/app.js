@@ -94,7 +94,7 @@ function markSelected() {
 function renderDetail() {
   const slug = t => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const cards = actsFor(state.grade, state.unit).map((a, i) => `
-    <a class="deck-card activity" href="${a.url}" style="--acc: var(--${COLORS[i % COLORS.length]})">
+    <a class="deck-card activity" href="${a.url}?from=g${state.grade}-u${state.unit}" style="--acc: var(--${COLORS[i % COLORS.length]})">
       <span class="activity-art">${PLAY_ICON}<img src="${a.img || "images/" + slug(a.title) + ".png"}" alt="" onerror="this.remove()"></span>
       <span class="activity-text">
         <span class="deck-card-title">${a.title}</span>
