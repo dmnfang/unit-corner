@@ -52,7 +52,8 @@ const ACTIVITIES = [
   { title: "Plural Relay", note: "Team conversation chain",          url: BASE + "g4-u7-relay/", units: [[4, 7]] },
 
   // Grade 5 Unit 6: At a restaurant.
-  { title: "Restaurant",  note: "Order 3 items and say the total",  url: BASE + "restaurant/",   units: [[5, 6]] },
+  { title: "Order Practice",   note: "Order 3 items and say the total", url: BASE + "g5-u6-order/", units: [[5, 6]] },
+  { title: "Restaurant Relay", note: "Team conversation chain",         url: BASE + "g5-u6-relay/", units: [[5, 6]] },
 
   // Grade 6 Unit 6: Save the animals.
   { title: "Make a Speech", note: "Build a short speech",           url: BASE + "grade6-speech/", units: [[6, 6]] }
