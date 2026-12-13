@@ -44,20 +44,25 @@ const ACTIVITIES = [
   { title: "Shape Relay",  note: "Speaking practice",               url: BASE + "shape-relay/",  units: [[3, 7]] },
 
   // Grade 3 Unit 8: What's this?
-  { title: "3 Hints",  note: "Guess from three hints",             url: BASE + "g3-u8-hints/",   units: [[3, 8]] },
-  { title: "Hot Seat", note: "The class gives the hints",           url: BASE + "g3-u8-hotseat/", units: [[3, 8]] },
-  { title: "Zoom Out", note: "Guess as the picture zooms out",      url: BASE + "g3-u8-zoomout/", units: [[3, 8]] },
-  { title: "Relay",    note: "Pass What's this? down the line",     url: BASE + "g3-u8-relay/",   units: [[3, 8]] },
+  { title: "Three Hints", note: "Guess from three hints",           url: BASE + "whats-this-hints/",      units: [[3, 8]] },
+  { title: "Silhouette",  note: "Name the shadow",                  url: BASE + "whats-this-silhouette/", units: [[3, 8]] },
+  { title: "Zoom Out",    note: "Guess as the picture zooms out",   url: BASE + "whats-this-zoom/",       units: [[3, 8]] },
 
   // Grade 4 Unit 7: What do you want?
-  { title: "Plural Relay", note: "Team conversation chain",          url: BASE + "g4-u7-relay/", units: [[4, 7]] },
+  { title: "Relay", note: "Team conversation chain", url: BASE + "g4-u7-relay/", img: "images/g4-u7-relay.png", units: [[4, 7]] },
+
+  // Grade 4 Unit 8: This is my favorite place.
+  { title: "Animal Hunt", note: "Find the hidden animals in order", url: BASE + "g4-u8-animal-hunt/", img: "images/g4-u8-animal-hunt.png", units: [[4, 8]] },
+  { title: "Map Game",    note: "Walk around the school map",      url: BASE + "g4-u8-map-game/",    img: "images/g4-u8-map-game.png",    units: [[4, 8]] },
+
+  // Grade 5 Unit 5: Let's go to the zoo.
+  { title: "Map Game", note: "Give directions to the places", url: BASE + "g5-u5-map-game/", img: "images/g5-u5-map-game.png", units: [[5, 5]] },
 
   // Grade 5 Unit 6: At a restaurant.
-  { title: "Order Practice",   note: "Order 3 items and say the total", url: BASE + "g5-u6-order/", units: [[5, 6]] },
-  { title: "Restaurant Relay", note: "Team conversation chain",         url: BASE + "g5-u6-relay/", units: [[5, 6]] },
+  { title: "Restaurant",  note: "Order 3 items and say the total",  url: BASE + "restaurant/",   units: [[5, 6]] },
 
   // Grade 6 Unit 6: Save the animals.
-  { title: "Make a Speech", note: "Build a short speech",           url: BASE + "g6-u6-buildspeech/", units: [[6, 6]] }
+  { title: "Make a Speech", note: "Build a short speech",           url: BASE + "grade6-speech/", units: [[6, 6]] }
 ];
 /* Activity art: drop a square image at images/<title-slug>.png (for example
    images/abc-remix.png for "ABC Remix"). Add img: "images/other.png" to an
