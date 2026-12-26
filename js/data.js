@@ -44,9 +44,10 @@ const ACTIVITIES = [
   { title: "Shape Relay",  note: "Speaking practice",               url: BASE + "shape-relay/",  units: [[3, 7]] },
 
   // Grade 3 Unit 8: What's this?
-  { title: "Three Hints", note: "Guess from three hints",           url: BASE + "whats-this-hints/",      units: [[3, 8]] },
-  { title: "Silhouette",  note: "Name the shadow",                  url: BASE + "whats-this-silhouette/", units: [[3, 8]] },
-  { title: "Zoom Out",    note: "Guess as the picture zooms out",   url: BASE + "whats-this-zoom/",       units: [[3, 8]] },
+  { title: "Three Hints", note: "Guess from three hints",         url: BASE + "g3-u8-hints/",  units: [[3, 8]] },
+  { title: "Hot Seat",    note: "Give hints so your partner guesses", url: BASE + "g3-u8-hotseat/", units: [[3, 8]] },
+  { title: "Zoom Out",    note: "Guess as the picture zooms out", url: BASE + "g3-u8-zoomout/", units: [[3, 8]] },
+  { title: "Relay",       note: "Ask What's this? and answer",   url: BASE + "g3-u8-relay/",    img: "images/g3-u8-relay.png", units: [[3, 8]] },
 
   // Grade 4 Unit 7: What do you want?
   { title: "Relay", note: "Team conversation chain", url: BASE + "g4-u7-relay/", img: "images/g4-u7-relay.png", units: [[4, 7]] },
