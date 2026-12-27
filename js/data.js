@@ -32,6 +32,7 @@ const UNITS = {
 };
 
 const BASE = "https://dmnfang.github.io/";
+const HUB_URL = BASE + "altools/"; /* TODO: set to the real ALTools URL */
 const ACTIVITIES = [
   // Alphabet (Grade 3 and 4, Unit 6)
   { title: "ABC Remix",  note: "Chant along to the ABC song",       url: BASE + "abc-remix/",  units: [[3, 6], [4, 6]] },

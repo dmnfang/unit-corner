@@ -3,6 +3,8 @@ const root = document.getElementById("root");
 const svg = d =>
   `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const FULL_ICON = svg('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />');
+const HOME_ICON =
+  '<svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M219.31,108.68l-80-80a16,16,0,0,0-22.62,0l-80,80A15.87,15.87,0,0,0,32,120v96a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V160h32v56a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V120A15.87,15.87,0,0,0,219.31,108.68ZM208,208H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48V120l80-80,80,80Z"/></svg>';
 const PLAY_ICON = svg('<path d="M8 5v14l11-7z" />');
 
 /* Each activity card gets its own CLR mode color, in order */
@@ -41,7 +43,10 @@ function toggleFullscreen() {
 /* ---------- Shell (built once) ---------- */
 root.innerHTML = `<div class="app-shell"><div class="home-screen">
   <header class="app-header">
-    <span class="brand-name">Unit Corner</span>
+    <div class="brand">
+      <a class="icon-btn" href="${HUB_URL}" aria-label="Back to ALTools">${HOME_ICON}</a>
+      <span class="brand-name">Unit Corner</span>
+    </div>
     <div class="header-actions">
       <button class="icon-btn" id="fs" aria-label="Full screen">${FULL_ICON}</button>
     </div>
