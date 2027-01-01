@@ -50,12 +50,19 @@ const ACTIVITIES = [
   { title: "Zoom Out",    note: "Guess as the picture zooms out", url: BASE + "g3-u8-zoomout/", units: [[3, 8]] },
   { title: "Relay",       note: "Ask What's this? and answer",   url: BASE + "g3-u8-relay/",    img: "images/g3-u8-relay.png", units: [[3, 8]] },
 
+  // Grade 3 Unit 9: Who are you?
+  { title: "Animal Quiz", note: "Learn the animals, then guess from 3 hints", url: BASE + "g3-u9-quiz/", units: [[3, 9]] },
+
   // Grade 4 Unit 7: What do you want?
   { title: "Relay", note: "Team conversation chain", url: BASE + "g4-u7-relay/", img: "images/g4-u7-relay.png", units: [[4, 7]] },
 
   // Grade 4 Unit 8: This is my favorite place.
   { title: "Animal Hunt", note: "Find the hidden animals in order", url: BASE + "g4-u8-animal-hunt/", img: "images/g4-u8-animal-hunt.png", units: [[4, 8]] },
   { title: "Map Game",    note: "Walk around the school map",      url: BASE + "g4-u8-map-game/",    img: "images/g4-u8-map-game.png",    units: [[4, 8]] },
+
+  // Grade 4 Unit 9: This is my day.
+  { title: "My Day Swap", note: "Put the day in the right order", url: BASE + "g4-u9-swap/", units: [[4, 9]] },
+  { title: "My Day Quiz", note: "Build your day, then take the quiz", url: BASE + "g4-u9-quiz/", units: [[4, 9]] },
 
   // Grade 5 Unit 5: Let's go to the zoo.
   { title: "Map Game", note: "Give directions to the places", url: BASE + "g5-u5-map-game/", img: "images/g5-u5-map-game.png", units: [[5, 5]] },
